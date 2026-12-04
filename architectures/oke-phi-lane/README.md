@@ -107,6 +107,9 @@ A GPU shape is not required to reproduce the isolation result. The sealed lane's
 guarantee is a property of its subnet, not of what runs there — swap the PHI node
 pool to any CPU shape and the measurement is unchanged.
 
+## Recorded Demo
+[Watch the recorded demo](demo-video/phi-lane-demo.mp4)
+
 ## Findings
 
 [FINDINGS.md](FINDINGS.md) records six issues from the build, including a
