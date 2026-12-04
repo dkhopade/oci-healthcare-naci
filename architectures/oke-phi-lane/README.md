@@ -108,7 +108,7 @@ guarantee is a property of its subnet, not of what runs there — swap the PHI n
 pool to any CPU shape and the measurement is unchanged.
 
 ## Recorded Demo
-[Watch the recorded demo](demo-video/phi-lane-demo.mp4)
+https://github.com/user-attachments/assets/f19b0a70-3cec-4333-8d2b-7a3c65c128aa
 
 ## Findings
 
