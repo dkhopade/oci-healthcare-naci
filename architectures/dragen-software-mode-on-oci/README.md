@@ -16,6 +16,8 @@ The pilot completed the licensed 35× HG002 run on DRAGEN 4.6.2 using a private 
 
 ## Reference architecture
 
+The diagrams use service icons from the [OCI Architecture Diagram Toolkit](https://docs.oracle.com/en-us/iaas/Content/General/Reference/graphicsfordiagrams.htm).
+
 ### Installation
 
 ![Resource Manager deploys a DRAGEN VM in a private subnet of an existing or stack-created VCN. An encrypted Block Volume attaches to the VM, an artifact bucket supplies software, and OCI DNS supports certificate validation.](images/dragen-installation.png)
